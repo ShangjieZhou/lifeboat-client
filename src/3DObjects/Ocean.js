@@ -165,14 +165,14 @@ export function Ocean(props) {
                 color={new THREE.Color(0x00aaeb)}
                 onBeforeCompile={shaderModifier}
                 transparent={true}
-                opacity={0.9}
+                opacity={0.85}
                 flatShading={true}
             // shininess={80}
             // envMap={environmentMapTexture}
             // reflectivity={1}
-            // emissive={0x22d8ee}
-            // emissiveMap={checkTex}
-            // emissiveIntensity={0.6}
+            emissive={0x22d8ee}
+            emissiveMap={checkTex}
+            emissiveIntensity={0.2}
             />
         </mesh>
     )

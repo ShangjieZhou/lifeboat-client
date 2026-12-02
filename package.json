@@ -12,6 +12,7 @@
     "bootstrap": "^5.1.3",
     "drei": "^2.2.21",
     "glsl-noise": "^0.0.0",
+    "glsl-transpiler": "^1.8.5",
     "glslify": "^7.1.1",
     "gltfjsx": "^4.6.3",
     "node-sass": "^7.0.1",
