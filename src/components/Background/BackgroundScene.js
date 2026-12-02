@@ -31,6 +31,7 @@ const CameraController = () => {
     () => {
       const controls = new OrbitControls(camera, gl.domElement);
 
+
       camera.fov = 50;
       camera.position.set(20, 10, 80);
       camera.updateProjectionMatrix();
@@ -66,7 +67,7 @@ function BackgroundScene(props) {
 
   useEffect(() => {
     console.log(sceneLoaded)
-  })
+  }, [])
 
   return (
     <div id='background'>
@@ -75,15 +76,12 @@ function BackgroundScene(props) {
           <CameraController />
 
           <ambientLight
-            intensity={0.1}
+            intensity={0.04}
           />
           <directionalLight
-            intensity={0.8}
+            intensity={0.12}
             position={[2, 2, 2]}
-          />
-
-          <Harter />
-          
+          />          
 
           <Mountain onFinish={sceneReady} />
           <Stars onFinish={sceneReady} />
